@@ -9,26 +9,26 @@
   },
   "eu.kanade.tachiyomi.extension.en.templescan": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/5244cf4/tachiyomi-en.templescan-v1.6.70.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/b2b8ed0/tachiyomi-en.templescan-v1.6.70.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/5244cf4/tachiyomi-en.templescan-v1.6.70.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/b2b8ed0/tachiyomi-en.templescan-v1.6.70.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.dragontranslationorg": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/bac637a/tachiyomi-es.dragontranslationorg-v1.6.68.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/7a82aaf/tachiyomi-es.dragontranslationorg-v1.6.69.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/bac637a/tachiyomi-es.dragontranslationorg-v1.6.68.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/7a82aaf/tachiyomi-es.dragontranslationorg-v1.6.69.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.emperorscan": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/5244cf4/tachiyomi-es.emperorscan-v1.6.75.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/b2b8ed0/tachiyomi-es.emperorscan-v1.6.75.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/5244cf4/tachiyomi-es.emperorscan-v1.6.75.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/b2b8ed0/tachiyomi-es.emperorscan-v1.6.75.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.mangamx": {
@@ -49,10 +49,10 @@
   },
   "eu.kanade.tachiyomi.extension.es.yupmanga": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/14e2239/tachiyomi-es.yupmanga-v1.6.4.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/b2b8ed0/tachiyomi-es.yupmanga-v1.6.4.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/14e2239/tachiyomi-es.yupmanga-v1.6.4.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/b2b8ed0/tachiyomi-es.yupmanga-v1.6.4.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.zonatmoto": {
