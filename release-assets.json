@@ -1,10 +1,10 @@
 {
   "eu.kanade.tachiyomi.extension.all.mangadex": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.mangadex-v1.6.6.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/5cd0de3/tachiyomi-all.mangadex-v1.6.7.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.mangadex-v1.6.6.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/5cd0de3/tachiyomi-all.mangadex-v1.6.7.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.en.templescan": {
