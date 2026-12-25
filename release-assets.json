@@ -1,34 +1,34 @@
 {
   "eu.kanade.tachiyomi.extension.all.mangadex": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-all.mangadex-v1.6.7.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-all.mangadex-v1.6.8.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-all.mangadex-v1.6.7.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-all.mangadex-v1.6.8.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.en.templescan": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-en.templescan-v1.6.73.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-en.templescan-v1.6.74.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-en.templescan-v1.6.73.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-en.templescan-v1.6.74.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.dragontranslationorg": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-es.dragontranslationorg-v1.6.75.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-es.dragontranslationorg-v1.6.76.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-es.dragontranslationorg-v1.6.75.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-es.dragontranslationorg-v1.6.76.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.emperorscan": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-es.emperorscan-v1.6.75.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-es.emperorscan-v1.6.76.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-es.emperorscan-v1.6.75.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-es.emperorscan-v1.6.76.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.mangamx": {
@@ -41,18 +41,18 @@
   },
   "eu.kanade.tachiyomi.extension.es.manhwaweb": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-es.manhwaweb-v1.6.18.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-es.manhwaweb-v1.6.19.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-es.manhwaweb-v1.6.18.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-es.manhwaweb-v1.6.19.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.yupmanga": {
     "apk": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-es.yupmanga-v1.6.4.apk"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-es.yupmanga-v1.6.5.apk"
     },
     "jar": {
-      "url": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-es.yupmanga-v1.6.4.jar"
+      "url": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-es.yupmanga-v1.6.5.jar"
     }
   },
   "eu.kanade.tachiyomi.extension.es.zonatmoto": {
